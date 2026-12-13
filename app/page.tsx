@@ -8,11 +8,12 @@ import { fitDescription, fitTitle, socialMetadata } from '@/lib/seo-metadata';
 const homeUrl = absoluteUrl('/');
 
 const HOME_TITLE = fitTitle([
-  `Zonas de bajas emisiones (ZBE) ${SEO_CURRENT_YEAR}: mapa y restricciones por etiqueta DGT`,
   `Zonas de bajas emisiones ${SEO_CURRENT_YEAR}: mapa y etiqueta DGT`,
+  `Zonas de bajas emisiones (ZBE) ${SEO_CURRENT_YEAR}: mapa y etiqueta DGT`,
   `ZBE ${SEO_CURRENT_YEAR}: mapa y restricciones por etiqueta DGT`,
 ]);
 const HOME_DESCRIPTION = fitDescription([
+  `Consulta el mapa de todas las Zonas de Bajas Emisiones (ZBE) en España en ${SEO_CURRENT_YEAR}: restricciones por etiqueta DGT, horarios, multas y excepciones.`,
   'Comprueba si tu coche puede entrar en las ZBE de cada ciudad de España según su etiqueta DGT. Mapa interactivo, ordenanzas, multas y excepciones.',
 ]);
 

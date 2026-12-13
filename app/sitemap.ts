@@ -8,8 +8,10 @@ import { isBadgePageNoIndex } from '../lib/badge-page-insights.ts';
 // Exportación estática: el sitemap se genera en el build.
 export const dynamic = 'force-static';
 
+const SITEMAP_LAST_MODIFIED = new Date('2026-12-13T00:00:00Z');
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+  const lastModified = SITEMAP_LAST_MODIFIED;
 
   // 1. Home
   const routes: MetadataRoute.Sitemap = [

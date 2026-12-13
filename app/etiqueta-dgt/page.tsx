@@ -13,6 +13,7 @@ import { absoluteUrl } from '@/lib/site';
 import { FUEL_CHOICES } from '@/lib/vehicle-selection';
 
 const ETIQUETA_ROUTE = '/etiqueta-dgt';
+const CROSS_SECTION_MATRICULA = '/es/matricula';
 const ETIQUETA_TITLE = fitTitle([
   `Etiqueta ambiental de la DGT ${SEO_CURRENT_YEAR}: qué etiqueta tiene tu coche`,
   `Etiqueta ambiental DGT ${SEO_CURRENT_YEAR}: qué etiqueta tiene tu coche`,
@@ -124,7 +125,12 @@ export default function EtiquetaDgtPage() {
         Etiqueta ambiental de la DGT: qué etiqueta tiene tu coche
       </h1>
       <p className="mt-2 mb-6 text-sm text-secondary max-w-2xl">
-        Elige el combustible y el año de matriculación de tu coche y te decimos qué distintivo le corresponde.
+        Elige el combustible y el año de matriculación de tu coche y te decimos qué distintivo le corresponde. Si no
+        recuerdas cuándo se matriculó por primera vez, puedes estimarlo con el{' '}
+        <a href={CROSS_SECTION_MATRICULA} className="text-accent hover:text-accent-hover underline font-medium">
+          buscador de año por matrícula
+        </a>
+        .
       </p>
       <EtiquetaCalculator />
       <AdSlot />
