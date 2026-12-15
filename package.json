@@ -10,7 +10,9 @@
     "prisma:push": "prisma db push",
     "db:seed": "tsx scripts/seed.ts",
     "dgt:ingest": "tsx scripts/ingest-dgt.ts",
+    "atlaszbe:descargar": "tsx scripts/descargar-atlaszbe.ts",
     "atlaszbe:import": "tsx scripts/import-atlaszbe.ts",
+    "atlaszbe:actualizar": "npm run atlaszbe:descargar && npm run atlaszbe:import && npm run perimeters:import",
     "perimeters:import": "node --experimental-sqlite --import tsx scripts/import-official-perimeters.ts"
   },
   "dependencies": {

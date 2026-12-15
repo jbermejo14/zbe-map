@@ -850,6 +850,15 @@ export type AtlasZbeFile = (typeof ATLAS_ZBE_FILES)[number];
 export function validateAtlasZbeFile(file: AtlasZbeFile, content: string): unknown;
 ```
 
+```ts
+/** Lanza Error si counts.zones o counts.municipalities de meta.json no coinciden con la longitud de las listas de zonas.json y municipios.json. */
+export function validateAtlasZbeConsistency(meta: unknown, zonas: unknown, municipios: unknown): void;
+```
+
+`validateAtlasZbeConsistency` evita publicar un lote cuyos recuentos no cuadran (descarga truncada o versión a medias); el script la llama tras validar los tres ficheros y antes de escribir. Además cada elemento de `zonas` debe tener `id` string y cada uno de `municipios`, `ine` string, `meta.json` exige `dataVersion` y `generatedAt` como cadenas no vacías, y la descarga tiene un tiempo límite de 60 s.
+
+Regla `.anterior`: antes de renombrar, el script copia los tres ficheros vigentes a `<nombre>.anterior` en la misma carpeta; si falla algún renombrado restaura los tres desde `.anterior` y relanza el error; al terminar bien borra los `.anterior`. Los `*.descarga.tmp` se borran siempre (`finally`).
+
 ### Z11.3 Scripts npm
 
 - `atlaszbe:descargar`: ejecuta `scripts/descargar-atlaszbe.ts` con el mismo cargador que `atlaszbe:import`.
