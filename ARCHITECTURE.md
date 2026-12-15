@@ -822,3 +822,41 @@ Petición del titular:
 - `lib/network.ts` lee en compilación el JSON de `ODODEX_RED_ENLACES` (formato en `../ododex-sitio/ARCHITECTURE.md` §10), con caché por ruta. Sin variable o sin fichero devuelve `null`; JSON inválido o `version !== 1` lanza un `Error` en español.
 - Esta web solo recibe el pie: `components/Footer.tsx` (parámetro `redSecciones`, que pasa `app/layout.tsx`) pinta « Otras webs de Ododex » con las secciones sin la propia, con `<a href>` tal cual (son de otra sección: sin `next/link` ni `assetPath`). Sin red no se pinta.
 - Pruebas: `tests/network.test.ts` (módulo) y `tests/network-footer.test.tsx` (pie).
+
+## Z11 — Actualización diaria de Atlas ZBE (15/12/2026)
+
+### Z11.1 Motivo
+
+La copia de `data/atlaszbe/` se importó a mano el 15/11/2026 y la web se compiló con ese estado congelado. Un mes después, Cádiz seguía anunciando "el aviso termina el 26 de noviembre" y un calendario con multas desde el 27/11 que el ayuntamiento no ha aplicado, y Sagunto no pasaba a sancionar el 15/12. Atlas ZBE publica una versión nueva cada día en `https://datos.atlaszbe.es/v1/` (mismo formato que la copia local). La solución es descargarla, importarla con la fecha del día y recompilar cada día. No se deduce el estado solo por fechas: Atlas es quien sabe si un ayuntamiento ha empezado a multar.
+
+### Z11.2 Script `scripts/descargar-atlaszbe.ts`
+
+Descarga `meta.json`, `zonas.json` y `municipios.json` de `https://datos.atlaszbe.es/v1/` y los escribe en `data/atlaszbe/`. No toca `ATRIBUCION.md` ni `LICENSE-DbCL`.
+
+- Valida cada respuesta antes de escribir nada: HTTP 200, JSON válido y, en `meta.json`, `schema === "v1"` y `counts.zones` y `counts.municipalities` numéricos mayores que 0. Si `zonas.json` o `municipios.json` no son arrays no vacíos (o el contenedor que use la copia actual, mira cómo los lee `scripts/import-atlaszbe.ts`), falla.
+- Escribe los tres ficheros solo si los tres son válidos: o se actualizan todos o ninguno (escribe a temporales en la misma carpeta y renombra al final).
+- Errores explícitos: `Error` con la URL, el estado HTTP o el motivo de la validación, y qué hacer ("vuelve a ejecutar npm run atlaszbe:descargar más tarde").
+- Al terminar, imprime `dataVersion` y `generatedAt` de la versión descargada.
+- La parte pura va en `lib/atlas-zbe-download.ts` (sin E/S ni red):
+
+```ts
+/** URL base de las versiones publicadas de Atlas ZBE. */
+export const ATLAS_ZBE_BASE_URL = 'https://datos.atlaszbe.es/v1/';
+/** Ficheros que se descargan, en el orden en que se validan. */
+export const ATLAS_ZBE_FILES = ['meta.json', 'zonas.json', 'municipios.json'] as const;
+export type AtlasZbeFile = (typeof ATLAS_ZBE_FILES)[number];
+
+/** Lanza Error con el fichero y el motivo si `content` (texto JSON) no es una versión válida de ese fichero. Devuelve el JSON parseado. */
+export function validateAtlasZbeFile(file: AtlasZbeFile, content: string): unknown;
+```
+
+### Z11.3 Scripts npm
+
+- `atlaszbe:descargar`: ejecuta `scripts/descargar-atlaszbe.ts` con el mismo cargador que `atlaszbe:import`.
+- `atlaszbe:actualizar`: `npm run atlaszbe:descargar && npm run atlaszbe:import && npm run perimeters:import` (el orden lo exige la nota de `import-atlaszbe.ts`).
+
+### Z11.4 Criterios de aceptación
+
+- `tests/atlas-zbe-download.test.ts`, sin red: un `meta.json` válido pasa; schema distinto de `v1`, `counts` a 0 o JSON roto fallan con un mensaje que nombra el fichero; `zonas.json` y `municipios.json` vacíos fallan; uno válido pasa.
+- `npm test` pasa entero.
+- `npm run atlaszbe:actualizar` funciona en local (lo ejecuta la sesión principal, no el implementador).
