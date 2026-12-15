@@ -3645,7 +3645,7 @@
       "verifiedOn": "2026-10-23",
       "officialUrl": "https://madrid.es/go/zbe",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Madrid (Madrid ZBE)",
       "calendar": [
         {
@@ -3694,7 +3694,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://madrid.es/go/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -8324,7 +8324,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.barcelona/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Barcelona",
       "calendar": [
         {
@@ -8889,7 +8889,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.valencia.es/cas/movilidad/inicio/-/content/area-de-prioritat-residencial-de-ciutat-vella",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Valencia",
       "calendar": [
         {
@@ -9176,7 +9176,7 @@
       "verifiedOn": "2026-10-23",
       "officialUrl": "https://www.sevilla.org/servicios/movilidad",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE SEVILLA CARTUJA",
       "calendar": [
         {
@@ -9196,7 +9196,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.sevilla.org/servicios/movilidad",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -9698,7 +9698,7 @@
       "verifiedOn": "2026-10-23",
       "officialUrl": "https://www.zaragoza.es/sede/portal/movilidad/bajas-emisiones/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE 2 Centro",
       "calendar": [
         {
@@ -10921,7 +10921,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.malaga.eu",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Ayuntamiento de Malaga ZBE",
       "calendar": []
     }
@@ -11470,7 +11470,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.bilbao.eus/cs/Satellite?cid=1279231359138&language=es&pagename=Bilbaonet%2FPage%2FBIO_contenidoFinal",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Bilbao",
       "calendar": [
         {
@@ -11516,7 +11516,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.bilbao.eus/cs/Satellite?cid=1279231359138&language=es&pagename=Bilbaonet%2FPage%2FBIO_contenidoFinal",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -11811,7 +11811,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://www.alicante.es/es/contenidos/preguntas-frecuentes-zbe-alicante",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Alicante",
       "calendar": [
         {
@@ -11829,7 +11829,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.alicante.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -15272,7 +15272,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://acire.cordoba.es/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Córdoba (calles A.CI.RE. del casco histórico)",
       "calendar": [
         {
@@ -15294,7 +15294,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://acire.cordoba.es/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -15660,7 +15660,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.valladolid.es",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Valladolid",
       "calendar": [
         {
@@ -15708,7 +15708,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.valladolid.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -16176,7 +16176,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.mobipalma.mobi/informacio-zona-baixes-emissions-zbe/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Ayuntamiento de Palma",
       "calendar": [
         {
@@ -16215,7 +16215,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.mobipalma.mobi/informacio-zona-baixes-emissions-zbe/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -16271,7 +16271,7 @@
       "label": "En tramitación",
       "sentence": "Las Palmas de Gran Canaria tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "perimeterSource": null
   },
@@ -17394,7 +17394,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.donostia.eus/ige",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Donostia / San Sebastián",
       "calendar": [
         {
@@ -17427,7 +17427,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.donostia.eus/ige",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -17971,7 +17971,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.coruna.gal/mobilidade/gl/detalle-contenido/proxecto-piloto-de-zonas-de-baixas-emisions/contenido/1453823979361",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "A Coruña - Ciudad Vieja",
       "calendar": [
         {
@@ -17989,7 +17989,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.coruna.gal/mobilidade/gl/detalle-contenido/proxecto-piloto-de-zonas-de-baixas-emisions/contenido/1453823979361",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -19689,7 +19689,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "http://www.movilidadgranada.com/zbe.php",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Granada",
       "calendar": [
         {
@@ -19721,7 +19721,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "http://www.movilidadgranada.com/zbe.php",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -20368,7 +20368,7 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://zbe.vigo.org/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Vigo Centro",
       "calendar": [
         {
@@ -20433,7 +20433,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://zbe.vigo.org/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -20489,7 +20489,7 @@
       "label": "En tramitación",
       "sentence": "Gijón tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "perimeterSource": null
   },
@@ -20754,7 +20754,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbesantander.es/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Santander",
       "calendar": [
         {
@@ -20781,7 +20781,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://zbesantander.es/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -21313,7 +21313,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://movilidad.aytoburgos.es/smyt/-/asset_publisher/oQWr6VPvtGEc/content/id/117520481",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Burgos",
       "calendar": [
         {
@@ -21350,7 +21350,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://movilidad.aytoburgos.es/smyt/-/asset_publisher/oQWr6VPvtGEc/content/id/117520481",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -22137,7 +22137,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.aytosalamanca.es/w/zona-de-bajas-emisiones",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE 2 Zona Centro (Salamanca)",
       "calendar": [
         {
@@ -22184,7 +22184,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.aytosalamanca.es/w/zona-de-bajas-emisiones",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -22514,7 +22514,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://www.oviedo.es/zbe",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Ayuntamiento de Oviedo - Anillo Interior",
       "calendar": [
         {
@@ -22534,7 +22534,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.oviedo.es/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -22975,7 +22975,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.badalona.cat/ca/serveis-ajuntament/transports-i-mobilitat/programes-i-serveis/next-generation-mobilitat/pagina-zona-de-baixes-emissions",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Badalona",
       "calendar": [
         {
@@ -22995,7 +22995,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.badalona.cat/ca/serveis-ajuntament/transports-i-mobilitat/programes-i-serveis/next-generation-mobilitat/pagina-zona-de-baixes-emissions",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -23755,7 +23755,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.barcelona/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE L'Hospitalet de Llobregat",
       "calendar": [
         {
@@ -23788,7 +23788,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.barcelona/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -24134,7 +24134,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://www.terrassa.cat/es/zbe",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Terrassa",
       "calendar": [
         {
@@ -24154,7 +24154,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.terrassa.cat/es/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -24444,7 +24444,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://web.sabadell.cat/zbe",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Sabadell",
       "calendar": [
         {
@@ -24464,7 +24464,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://web.sabadell.cat/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -24777,14 +24777,14 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://www.cartagena.es/gestion/documentos/acuerdosynormativas/65196.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Cartagena centro",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.cartagena.es/gestion/documentos/acuerdosynormativas/65196.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -25180,7 +25180,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.ayto-fuenlabrada.es/web/portal/zona-de-bajas-emisiones",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Fuenlabrada",
       "calendar": [
         {
@@ -25200,7 +25200,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.ayto-fuenlabrada.es/web/portal/zona-de-bajas-emisiones",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -25256,7 +25256,7 @@
       "label": "En tramitación",
       "sentence": "Alcorcón tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "perimeterSource": null
   },
@@ -25312,7 +25312,7 @@
       "label": "En tramitación",
       "sentence": "Leganés tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "perimeterSource": null
   },
@@ -25611,7 +25611,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.getafe.es/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Getafe",
       "calendar": [
         {
@@ -25645,7 +25645,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.getafe.es/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -25838,14 +25838,14 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/10/17/BOCM-20241017-62.PDF",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Móstoles (anillo centro)",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/10/17/BOCM-20241017-62.PDF",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -26536,7 +26536,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.pamplona.es/zona-de-bajas-emisiones-de-pamplona",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Casco Antiguo",
       "calendar": [
         {
@@ -26556,7 +26556,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.pamplona.es/zona-de-bajas-emisiones-de-pamplona",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -26830,14 +26830,14 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.castello.es",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Castellon ZBE",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.castello.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -27014,7 +27014,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.elche.es/2025/12/la-zona-de-bajas-emisiones-de-elche-entra-en-vigor-el-31-de-diciembre-sin-restricciones-generales/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Elx/Elche",
       "calendar": [
         {
@@ -27027,7 +27027,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.elche.es/2025/12/la-zona-de-bajas-emisiones-de-elche-entra-en-vigor-el-31-de-diciembre-sin-restricciones-generales/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -27470,7 +27470,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://almeriaciudad.es/uploads/normativas/2024-05/16.-reguladora-de-las-zonas-de-baja-emisiones-de-almeria.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Almería",
       "calendar": [
         {
@@ -27490,7 +27490,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://almeriaciudad.es/uploads/normativas/2024-05/16.-reguladora-de-las-zonas-de-baja-emisiones-de-almeria.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -28884,7 +28884,7 @@
       "verifiedOn": "2026-11-05",
       "officialUrl": "https://pmus.pontevedra.gal/zona-de-baixas-emisions/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Pontevedra",
       "calendar": [
         {
@@ -28902,7 +28902,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://pmus.pontevedra.gal/zona-de-baixas-emisions/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     }
   },
@@ -29279,7 +29279,7 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://www.bopsantacruzdetenerife.es/boletines/2026/24-8-26/24-8-26.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Santa Cruz de Tenerife (Centro y El Toscal)",
       "calendar": [
         {
@@ -29311,7 +29311,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bopsantacruzdetenerife.es/boletines/2026/24-8-26/24-8-26.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -29367,7 +29367,7 @@
       "label": "En tramitación",
       "sentence": "Logroño tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "perimeterSource": null
   },
@@ -29793,7 +29793,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://bop.dipuleon.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-Ordenanza-de-movilidad/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE León",
       "calendar": [
         {
@@ -29809,7 +29809,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://bop.dipuleon.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-Ordenanza-de-movilidad/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -30226,7 +30226,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.huesca.es/w/ordenanza-reguladora-de-la-zona-de-bajas-emisiones",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Huesca",
       "calendar": [
         {
@@ -30244,7 +30244,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.huesca.es/w/ordenanza-reguladora-de-la-zona-de-bajas-emisiones",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     }
   },
@@ -30500,14 +30500,14 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://movilidad.ayto-alcaladehenares.es/zon/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Ayuntamiento de Alcalá de Henares",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://movilidad.ayto-alcaladehenares.es/zon/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -30812,7 +30812,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.ayto-torrejon.es/concejalias/movilidad/zona-bajas-emisiones-torrejon-de-ardoz",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Torrejón de Ardoz (casco antiguo)",
       "calendar": [
         {
@@ -30832,7 +30832,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.ayto-torrejon.es/concejalias/movilidad/zona-bajas-emisiones-torrejon-de-ardoz",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -31281,7 +31281,7 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/04/24/BOCM-20240424-72.PDF",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Parla",
       "calendar": [
         {
@@ -31315,7 +31315,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/04/24/BOCM-20240424-72.PDF",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -31564,7 +31564,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.alcobendas.org/es/temas/seguridad-ciudadana/zona-bajas-emisiones",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Alcobendas",
       "calendar": [
         {
@@ -31589,7 +31589,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.alcobendas.org/es/temas/seguridad-ciudadana/zona-bajas-emisiones",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -35280,7 +35280,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://www.lasrozas.es/node/11035",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "El Golf",
       "calendar": [
         {
@@ -35295,7 +35295,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.lasrozas.es/node/11035",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -35351,7 +35351,7 @@
       "label": "En tramitación",
       "sentence": "San Sebastián de los Reyes tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -35407,7 +35407,7 @@
       "label": "En tramitación",
       "sentence": "Pozuelo de Alarcón tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -36326,14 +36326,14 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://rivasciudad.maps.arcgis.com/apps/instant/sidebar/index.html?appid=731a0ef8962a49b0903401d5309bbfff",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Rivas-Vaciamadrid",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://rivasciudad.maps.arcgis.com/apps/instant/sidebar/index.html?appid=731a0ef8962a49b0903401d5309bbfff",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -36389,7 +36389,7 @@
       "label": "En tramitación",
       "sentence": "Valdemoro tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -36606,7 +36606,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/03/17/BOCM-20250317-61.PDF",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Majadahonda",
       "calendar": [
         {
@@ -36644,7 +36644,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2025/03/17/BOCM-20250317-61.PDF",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -36700,7 +36700,7 @@
       "label": "En tramitación",
       "sentence": "Collado Villalba tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -36756,7 +36756,7 @@
       "label": "En tramitación",
       "sentence": "Aranjuez tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -36812,7 +36812,7 @@
       "label": "Pendiente",
       "sentence": "Arganda del Rey aún no ha aprobado su ZBE: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -37061,7 +37061,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/08/28/BOCM-20240828-24.PDF",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Boadilla del Monte",
       "calendar": [
         {
@@ -37094,7 +37094,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bocm.es/boletin/CM_Orden_BOCM/2024/08/28/BOCM-20240828-24.PDF",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -37150,7 +37150,7 @@
       "label": "En tramitación",
       "sentence": "Pinto tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -37206,7 +37206,7 @@
       "label": "En tramitación",
       "sentence": "Colmenar Viejo tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -37573,7 +37573,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://web.trescantos.es/contenido/fondo-documental/OrdenanzaZBE.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE 1 Avenida de Colmenar Viejo (Tres Cantos)",
       "calendar": [
         {
@@ -37614,7 +37614,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://web.trescantos.es/contenido/fondo-documental/OrdenanzaZBE.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -38495,7 +38495,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.gramenet.cat/es/sites/zona-de-bajas-emisiones/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Santa Coloma de Gramenet",
       "calendar": [
         {
@@ -38540,7 +38540,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.gramenet.cat/es/sites/zona-de-bajas-emisiones/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -38693,7 +38693,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://www.mataro.cat/zbe",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Mataró",
       "calendar": [
         {
@@ -38726,7 +38726,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.mataro.cat/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -39367,7 +39367,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://mobilitat.reus.cat/zbe",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Reus",
       "calendar": [
         {
@@ -39400,7 +39400,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://mobilitat.reus.cat/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -39878,7 +39878,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://www.tarragona.cat/mobilitat/zona-de-baixes-emissions-zbe",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Tarragona",
       "calendar": [
         {
@@ -39910,7 +39910,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.tarragona.cat/mobilitat/zona-de-baixes-emissions-zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -40671,7 +40671,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://web.girona.cat/zbe",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Girona",
       "calendar": [
         {
@@ -40691,7 +40691,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://web.girona.cat/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -40928,7 +40928,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://www.paeria.cat/ca/serveis/zona-de-baixes-emissions-de-lleida/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Lleida",
       "calendar": [
         {
@@ -40982,7 +40982,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.paeria.cat/ca/serveis/zona-de-baixes-emissions-de-lleida/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -41718,14 +41718,14 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.barcelona/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Cornellà de Llobregat",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.barcelona/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -42596,7 +42596,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.amb.cat/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Sant Boi de Llobregat",
       "calendar": [
         {
@@ -42616,7 +42616,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.amb.cat/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -43457,7 +43457,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://www.santcugat.cat/web/zona-baixes-emissions",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Sant Cugat del Valles",
       "calendar": [
         {
@@ -43477,7 +43477,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.santcugat.cat/web/zona-baixes-emissions",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -43830,7 +43830,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://bop.diba.cat/anuncio/ver-pdf/3877290",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Manresa",
       "calendar": [
         {
@@ -43862,7 +43862,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://bop.diba.cat/anuncio/ver-pdf/3877290",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -44247,7 +44247,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://www.rubi.cat/zbe",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Rubí",
       "calendar": [
         {
@@ -44287,7 +44287,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.rubi.cat/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -44577,7 +44577,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://www.vilanova.cat/mobilitat/zbe",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Vilanova i la Geltrú",
       "calendar": [
         {
@@ -44609,7 +44609,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.vilanova.cat/mobilitat/zbe",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -45482,7 +45482,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.amb.cat/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Viladecans",
       "calendar": [
         {
@@ -45502,7 +45502,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.amb.cat/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -46023,7 +46023,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.amb.cat/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE El Prat del Llobregat",
       "calendar": [
         {
@@ -46043,7 +46043,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.amb.cat/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -46332,14 +46332,14 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.amb.cat/ca/web/mobilitat/mobilitat-sostenible/zbe/altres-zbe-metropolitanes/detall/-/projecteobert/zbe-castelldefels/29087325/11704",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Castelldefels",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.amb.cat/ca/web/mobilitat/mobilitat-sostenible/zbe/altres-zbe-metropolitanes/detall/-/projecteobert/zbe-castelldefels/29087325/11704",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -46476,7 +46476,7 @@
       "verifiedOn": "2026-11-12",
       "officialUrl": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_7677_1.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Granollers",
       "calendar": [
         {
@@ -46496,7 +46496,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_7677_1.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -47943,7 +47943,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.amb.cat/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Cerdanyola del Valles",
       "calendar": [
         {
@@ -47975,7 +47975,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.amb.cat/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -48192,7 +48192,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.molletvalles.cat/ca/actualitat/noticies/comenca-la-senyalitzacio-de-la-zona-de-baixes-emissions-de-mollet",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Mollet del Vallès",
       "calendar": [
         {
@@ -48207,7 +48207,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.molletvalles.cat/ca/actualitat/noticies/comenca-la-senyalitzacio-de-la-zona-de-baixes-emissions-de-mollet",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -48706,7 +48706,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://zbe.jerez.es/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Jerez Zona 2 (intramuros, solo en episodios)",
       "calendar": [
         {
@@ -48724,7 +48724,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://zbe.jerez.es/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -48780,7 +48780,7 @@
       "label": "En tramitación",
       "sentence": "Algeciras tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -48836,7 +48836,7 @@
       "label": "En tramitación",
       "sentence": "Marbella tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -49077,7 +49077,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-ordenanza-reguladora-de-la-zona-de-bajas-emisiones-y-de-las-zonas-de-especial-sensibilidad/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Dos Hermanas-Parque Tecnológico",
       "calendar": [
         {
@@ -49098,7 +49098,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-ordenanza-reguladora-de-la-zona-de-bajas-emisiones-y-de-las-zonas-de-especial-sensibilidad/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -49579,14 +49579,14 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.bopcadiz.es/boletin/Boletin-numero-033-del-ano-2026/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE San Fernando",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bopcadiz.es/boletin/Boletin-numero-033-del-ano-2026/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -49642,7 +49642,7 @@
       "label": "Pendiente",
       "sentence": "El Puerto de Santa María aún no ha aprobado su ZBE: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -50067,7 +50067,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://zbe.chiclana.es/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Chiclana de la Frontera",
       "calendar": [
         {
@@ -50118,7 +50118,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://zbe.chiclana.es/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -50174,7 +50174,7 @@
       "label": "En tramitación",
       "sentence": "Roquetas de Mar tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -50230,7 +50230,7 @@
       "label": "En tramitación",
       "sentence": "Jaén tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -50286,7 +50286,7 @@
       "label": "En tramitación",
       "sentence": "Huelva tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -50302,7 +50302,7 @@
     "status": "activa",
     "fineAmount": 200,
     "schedule": "Todos los días a todas horas",
-    "summary": "Cádiz tiene una zona de bajas emisiones: ZBE Cádiz. Hay restricciones, pero en periodo de aviso: todavía no se multa. El aviso termina el 26 de noviembre de 2026.",
+    "summary": "Cádiz tiene una zona de bajas emisiones: ZBE Cádiz. Hay restricciones, pero en periodo de aviso: todavía no se multa.",
     "parkingCondition": null,
     "exemptions": [],
     "rules": {
@@ -50320,11 +50320,11 @@
       },
       "B": {
         "status": "banned",
-        "reason": "Desde el 27 de mayo de 2026, los vehículos sin etiqueta y con etiqueta B no domiciliados en Cádiz no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Periodo de aviso sin multas de hasta seis meses (anexo 1); la fecha exacta de fin no es oficial. Libre para los vehículos que pagan el IVTM en Cádiz."
+        "reason": "Desde el 27 de mayo de 2026, los vehículos sin etiqueta y con etiqueta B no domiciliados en Cádiz no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Periodo de aviso sin multas (anexo 1). Sus seis meses máximos acabaron el 26/11/2026, pero el Ayuntamiento no ha anunciado cuándo empezará a multar y revisa la ZBE tras la sentencia de Málaga. Libre para los vehículos que pagan el IVTM en Cádiz; exentos con autorización, entre otros, PMR, hoteles y parkings, garajes, reparto, taxi/VTC e históricos."
       },
       "SIN_ETIQUETA": {
         "status": "banned",
-        "reason": "Desde el 27 de mayo de 2026, los vehículos sin etiqueta y con etiqueta B no domiciliados en Cádiz no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Periodo de aviso sin multas de hasta seis meses (anexo 1); la fecha exacta de fin no es oficial. Libre para los vehículos que pagan el IVTM en Cádiz."
+        "reason": "Desde el 27 de mayo de 2026, los vehículos sin etiqueta y con etiqueta B no domiciliados en Cádiz no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Periodo de aviso sin multas (anexo 1). Sus seis meses máximos acabaron el 26/11/2026, pero el Ayuntamiento no ha anunciado cuándo empezará a multar y revisa la ZBE tras la sentencia de Málaga. Libre para los vehículos que pagan el IVTM en Cádiz; exentos con autorización, entre otros, PMR, hoteles y parkings, garajes, reparto, taxi/VTC e históricos."
       }
     },
     "perimeterName": "ZBE Cádiz",
@@ -50574,7 +50574,7 @@
           "type": "Feature",
           "properties": {
             "nombre": "ZBE Cádiz",
-            "descripcion": "Hay restricciones, pero en periodo de aviso: todavía no se multa. El aviso termina el 26 de noviembre de 2026."
+            "descripcion": "Hay restricciones, pero en periodo de aviso: todavía no se multa."
           },
           "geometry": {
             "type": "MultiPolygon",
@@ -50869,15 +50869,15 @@
       "source": "atlaszbe",
       "state": "aviso",
       "label": "Periodo de aviso",
-      "sentence": "Hay restricciones, pero en periodo de aviso: todavía no se multa. El aviso termina el 26 de noviembre de 2026.",
-      "finesFrom": "2026-11-27",
-      "warningUntil": "2026-11-26",
-      "nextChange": "2026-11-27",
-      "confidence": "media",
-      "verifiedOn": "2026-11-03",
+      "sentence": "Hay restricciones, pero en periodo de aviso: todavía no se multa.",
+      "finesFrom": null,
+      "warningUntil": null,
+      "nextChange": "2027-05-27",
+      "confidence": "baja",
+      "verifiedOn": "2026-11-26",
       "officialUrl": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/05_mayo/BOP098_26-05-26.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Cádiz",
       "calendar": [
         {
@@ -50889,43 +50889,25 @@
           ]
         },
         {
-          "date": "2026-11-26",
-          "text": "Termina el periodo de aviso.",
-          "badges": []
-        },
-        {
-          "date": "2026-11-27",
-          "text": "Los vehículos sin etiqueta y con etiqueta B no domiciliados en Cádiz no pueden circular, todos los días a todas horas.",
-          "badges": [
-            "B",
-            "SIN_ETIQUETA"
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "text": "Empiezan las multas.",
-          "badges": []
-        },
-        {
-          "date": "2026-11-27",
-          "text": "Próximo cambio previsto en la ZBE.",
-          "badges": []
-        },
-        {
           "date": "2027-05-27",
-          "text": "Los vehículos sin etiqueta y con etiqueta B y C no domiciliados en Cádiz no pueden circular, todos los días a todas horas.",
+          "text": "Los vehículos sin etiqueta y con etiqueta B y C no domiciliados en Cádiz no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa).",
           "badges": [
             "C",
             "B",
             "SIN_ETIQUETA"
           ]
+        },
+        {
+          "date": "2027-05-27",
+          "text": "Próximo cambio previsto en la ZBE.",
+          "badges": []
         }
       ]
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bopcadiz.es/export/sites/default/.boletines_pdf/2026/05_mayo/BOP098_26-05-26.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -50981,7 +50963,7 @@
       "label": "En tramitación",
       "sentence": "Vélez-Málaga tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -51037,7 +51019,7 @@
       "label": "En tramitación",
       "sentence": "Mijas tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -51238,7 +51220,7 @@
       "verifiedOn": "2026-11-09",
       "officialUrl": "https://www.bopmalaga.es/cve.php?cve=20241202-04643-2024",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Fuengirola",
       "calendar": [
         {
@@ -51256,7 +51238,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.bopmalaga.es/cve.php?cve=20241202-04643-2024",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -51513,7 +51495,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://www.torremolinos.es/zbe-zonas-de-bajas-emisiones/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Torremolinos",
       "calendar": [
         {
@@ -51555,7 +51537,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.torremolinos.es/zbe-zonas-de-bajas-emisiones/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -51611,7 +51593,7 @@
       "label": "En tramitación",
       "sentence": "Benalmádena tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -51836,14 +51818,14 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://ayuntamiento.estepona.es/noticia/17162-el-ayuntamiento-aprueba-en-pleno-la-ordenanza-sobre-zonas-de-bajas-emisiones-para-dar-cumplimiento-a-normativas-estatales-y-europeas",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Estepona",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://ayuntamiento.estepona.es/noticia/17162-el-ayuntamiento-aprueba-en-pleno-la-ordenanza-sobre-zonas-de-bajas-emisiones-para-dar-cumplimiento-a-normativas-estatales-y-europeas",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -51899,7 +51881,7 @@
       "label": "En tramitación",
       "sentence": "Sanlúcar de Barrameda tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -52154,7 +52136,7 @@
       "verifiedOn": "2026-11-05",
       "officialUrl": "https://zbe.lalinea.es/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE II Parque Princesa Sofía (La Línea de la Concepción)",
       "calendar": [
         {
@@ -52210,7 +52192,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://zbe.lalinea.es/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -52451,7 +52433,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.motril.es",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Motril ZBE",
       "calendar": [
         {
@@ -52477,7 +52459,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.motril.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -52790,7 +52772,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.ciudaddelinares.es/movili",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Linares",
       "calendar": [
         {
@@ -52805,7 +52787,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.ciudaddelinares.es/movili",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -53216,7 +53198,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-ordenanza-municipal-reguladora-de-las-zonas-de-bajas-emisiones-ZBE/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Alcalá de Guadaíra",
       "calendar": [
         {
@@ -53234,7 +53216,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-ordenanza-municipal-reguladora-de-las-zonas-de-bajas-emisiones-ZBE/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -53290,7 +53272,7 @@
       "label": "En tramitación",
       "sentence": "El Ejido tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -53548,27 +53530,22 @@
       "state": "aprobada_sin_aplicar",
       "label": "Aprobada, sin aplicar",
       "sentence": "La ZBE está aprobada, pero las restricciones empiezan más adelante, el 1 de enero de 2027.",
-      "finesFrom": "2027-01-01",
+      "finesFrom": null,
       "warningUntil": null,
       "nextChange": "2027-01-01",
       "confidence": "media",
-      "verifiedOn": "2026-10-30",
+      "verifiedOn": "2026-12-11",
       "officialUrl": "https://torrevieja.es/sites/default/files/repositorio-archivos/ORDENANZA%20DE%20LA%20ZONA%20DE%20BAJAS%20EMISIONES%20DE%20TORREVIEJA.pdf",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Torrevieja (zona 1, Centro Urbano – Fachada Litoral)",
       "calendar": [
         {
           "date": "2027-01-01",
-          "text": "Los vehículos sin etiqueta no pueden circular, todos los días a todas horas.",
+          "text": "Los vehículos sin etiqueta no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa).",
           "badges": [
             "SIN_ETIQUETA"
           ]
-        },
-        {
-          "date": "2027-01-01",
-          "text": "Empiezan las multas.",
-          "badges": []
         },
         {
           "date": "2027-01-01",
@@ -53580,7 +53557,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://torrevieja.es/sites/default/files/repositorio-archivos/ORDENANZA%20DE%20LA%20ZONA%20DE%20BAJAS%20EMISIONES%20DE%20TORREVIEJA.pdf",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -53636,7 +53613,7 @@
       "label": "En tramitación",
       "sentence": "Orihuela tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -53745,7 +53722,7 @@
       "label": "En tramitación",
       "sentence": "Gandía tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -53801,7 +53778,7 @@
       "label": "En tramitación",
       "sentence": "Paterna tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -54370,7 +54347,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.benidorm.org",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Benidorm",
       "calendar": [
         {
@@ -54388,7 +54365,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.benidorm.org",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -54404,7 +54381,7 @@
     "status": "activa",
     "fineAmount": 200,
     "schedule": "Todos los días a todas horas",
-    "summary": "Sagunto tiene una zona de bajas emisiones: ZBE Sagunto, anillo interior (Ciutat Vella). Hay restricciones, pero en periodo de aviso: todavía no se multa. El aviso termina el 14 de diciembre de 2026.",
+    "summary": "Sagunto tiene una zona de bajas emisiones: ZBE Sagunto, anillo interior (Ciutat Vella). Las restricciones están en vigor y se multa desde el 15 de diciembre de 2026.",
     "parkingCondition": null,
     "exemptions": [],
     "rules": {
@@ -54414,19 +54391,19 @@
       },
       "ECO": {
         "status": "banned",
-        "reason": "Desde el 27 de octubre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Fase informativa, sin multas. Solo entran sin trámite la etiqueta 0 y los vehículos ya autorizados en la zona de acceso restringido de Ciutat Vella (residentes y demás autorizados, Resolución 610/2023). Los demás necesitan autorización municipal. La ordenanza no fija horario."
+        "reason": "Desde el 15 de diciembre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas. Multa de 200 € (infracción grave de la LSV). Mismas excepciones que en la fase informativa."
       },
       "C": {
         "status": "banned",
-        "reason": "Desde el 27 de octubre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Fase informativa, sin multas. Solo entran sin trámite la etiqueta 0 y los vehículos ya autorizados en la zona de acceso restringido de Ciutat Vella (residentes y demás autorizados, Resolución 610/2023). Los demás necesitan autorización municipal. La ordenanza no fija horario."
+        "reason": "Desde el 15 de diciembre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas. Multa de 200 € (infracción grave de la LSV). Mismas excepciones que en la fase informativa."
       },
       "B": {
         "status": "banned",
-        "reason": "Desde el 27 de octubre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Fase informativa, sin multas. Solo entran sin trámite la etiqueta 0 y los vehículos ya autorizados en la zona de acceso restringido de Ciutat Vella (residentes y demás autorizados, Resolución 610/2023). Los demás necesitan autorización municipal. La ordenanza no fija horario."
+        "reason": "Desde el 15 de diciembre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas. Multa de 200 € (infracción grave de la LSV). Mismas excepciones que en la fase informativa."
       },
       "SIN_ETIQUETA": {
         "status": "banned",
-        "reason": "Desde el 27 de octubre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas (en periodo de aviso, sin multa). Fase informativa, sin multas. Solo entran sin trámite la etiqueta 0 y los vehículos ya autorizados en la zona de acceso restringido de Ciutat Vella (residentes y demás autorizados, Resolución 610/2023). Los demás necesitan autorización municipal. La ordenanza no fija horario."
+        "reason": "Desde el 15 de diciembre de 2026, los vehículos sin etiqueta y con etiqueta B, C y ECO no pueden circular, todos los días a todas horas. Multa de 200 € (infracción grave de la LSV). Mismas excepciones que en la fase informativa."
       }
     },
     "perimeterName": "ZBE Sagunto, anillo interior (Ciutat Vella)",
@@ -54536,7 +54513,7 @@
           "type": "Feature",
           "properties": {
             "nombre": "ZBE Sagunto, anillo interior (Ciutat Vella)",
-            "descripcion": "Hay restricciones, pero en periodo de aviso: todavía no se multa. El aviso termina el 14 de diciembre de 2026."
+            "descripcion": "Las restricciones están en vigor y se multa desde el 15 de diciembre de 2026."
           },
           "geometry": {
             "type": "Polygon",
@@ -54643,17 +54620,17 @@
     "verificationStatus": "pending",
     "enforcement": {
       "source": "atlaszbe",
-      "state": "aviso",
-      "label": "Periodo de aviso",
-      "sentence": "Hay restricciones, pero en periodo de aviso: todavía no se multa. El aviso termina el 14 de diciembre de 2026.",
+      "state": "sanciona",
+      "label": "Se multa",
+      "sentence": "Las restricciones están en vigor y se multa desde el 15 de diciembre de 2026.",
       "finesFrom": "2026-12-15",
-      "warningUntil": "2026-12-14",
-      "nextChange": "2026-12-15",
+      "warningUntil": null,
+      "nextChange": null,
       "confidence": "media",
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://aytosagunto.es/es/actualidad/2026-10-27-sagunto-inicia-la-primera-fase-de-la-zona-de-bajas-emisiones-en-ciutat-vella/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Sagunto, anillo interior (Ciutat Vella)",
       "calendar": [
         {
@@ -54665,11 +54642,6 @@
             "B",
             "SIN_ETIQUETA"
           ]
-        },
-        {
-          "date": "2026-12-14",
-          "text": "Termina el periodo de aviso.",
-          "badges": []
         },
         {
           "date": "2026-12-15",
@@ -54685,18 +54657,13 @@
           "date": "2026-12-15",
           "text": "Empiezan las multas.",
           "badges": []
-        },
-        {
-          "date": "2026-12-15",
-          "text": "Próximo cambio previsto en la ZBE.",
-          "badges": []
         }
       ]
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://aytosagunto.es/es/actualidad/2026-10-27-sagunto-inicia-la-primera-fase-de-la-zona-de-bajas-emisiones-en-ciutat-vella/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -54752,7 +54719,7 @@
       "label": "En tramitación",
       "sentence": "Alcoy / Alcoi tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -54808,7 +54775,7 @@
       "label": "En tramitación",
       "sentence": "San Vicente del Raspeig tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -54864,7 +54831,7 @@
       "label": "En tramitación",
       "sentence": "Elda tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -54920,7 +54887,7 @@
       "label": "En tramitación",
       "sentence": "Villarreal / Vila-real tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -55178,7 +55145,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u7627e050_18b933a5b58__2031#summary_title_3",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Ayuntamiento de Vitoria-Gasteiz",
       "calendar": [
         {
@@ -55218,7 +55185,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=u7627e050_18b933a5b58__2031#summary_title_3",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -55274,7 +55241,7 @@
       "label": "En tramitación",
       "sentence": "Barakaldo tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -55330,7 +55297,7 @@
       "label": "En tramitación",
       "sentence": "Getxo tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -55386,7 +55353,7 @@
       "label": "En tramitación",
       "sentence": "Irun tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -55744,7 +55711,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://ourense.gal/gl/zbe-peatonal/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Ourense Centro",
       "calendar": [
         {
@@ -55771,7 +55738,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://ourense.gal/gl/zbe-peatonal/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -56052,7 +56019,7 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://concellodelugo.gal/gl/novas/o-concello-inicia-accions-informativas-sobre-o-funcionamento-da-zona-de-baixas-emisions-cun",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Lugo (Centro Histórico, intramuros)",
       "calendar": [
         {
@@ -56085,7 +56052,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://concellodelugo.gal/gl/novas/o-concello-inicia-accions-informativas-sobre-o-funcionamento-da-zona-de-baixas-emisions-cun",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -56141,7 +56108,7 @@
       "label": "En tramitación",
       "sentence": "Santiago de Compostela tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -56197,7 +56164,7 @@
       "label": "En tramitación",
       "sentence": "Ferrol tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -56253,7 +56220,7 @@
       "label": "En tramitación",
       "sentence": "Palencia tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -56309,7 +56276,7 @@
       "label": "En tramitación",
       "sentence": "Zamora tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -56654,14 +56621,14 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": null,
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Segovia",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://atlaszbe.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -57126,14 +57093,14 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.avila.es",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Ávila ZBE",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.avila.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -57457,7 +57424,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://zbe.ponferrada.org/ponferrada-zbe/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Ponferrada",
       "calendar": [
         {
@@ -57484,7 +57451,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://zbe.ponferrada.org/ponferrada-zbe/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -58109,7 +58076,7 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://bop.dipualba.es/servicesajax/descararchivobopcompleto/?a=22715",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Albacete (centro)",
       "calendar": [
         {
@@ -58136,7 +58103,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://bop.dipualba.es/servicesajax/descararchivobopcompleto/?a=22715",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -58673,14 +58640,14 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": null,
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Guadalajara",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://atlaszbe.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -58736,7 +58703,7 @@
       "label": "En tramitación",
       "sentence": "Toledo tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -59099,14 +59066,14 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": null,
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE 2 Casco Histórico (Talavera de la Reina)",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://atlaszbe.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -59925,7 +59892,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.ciudadreal.es/servicios-municipales/movilidad-y-transportes/zona-de-bajas-emisiones-zbe/calles-peatonales.html",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Ciudad Real",
       "calendar": [
         {
@@ -59950,7 +59917,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.ciudadreal.es/servicios-municipales/movilidad-y-transportes/zona-de-bajas-emisiones-zbe.html",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -60247,7 +60214,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": null,
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Cuenca",
       "calendar": [
         {
@@ -60298,7 +60265,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://atlaszbe.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -60354,7 +60321,7 @@
       "label": "En tramitación",
       "sentence": "Murcia tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -60410,7 +60377,7 @@
       "label": "En tramitación",
       "sentence": "Lorca tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -60787,7 +60754,7 @@
       "verifiedOn": "2026-10-22",
       "officialUrl": "https://zbe.molinadesegura.es",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "Molina de Segura",
       "calendar": [
         {
@@ -60824,7 +60791,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (geometría oficial)",
       "url": "https://zbe.molinadesegura.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "oficial"
     },
     "streets": null
@@ -60880,7 +60847,7 @@
       "label": "Pendiente",
       "sentence": "San Cristóbal de La Laguna aún no ha aprobado su ZBE: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -60936,7 +60903,7 @@
       "label": "Pendiente",
       "sentence": "Telde aún no ha aprobado su ZBE: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -60992,7 +60959,7 @@
       "label": "En tramitación",
       "sentence": "Arona tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -61048,7 +61015,7 @@
       "label": "En tramitación",
       "sentence": "Santa Lucía de Tirajana tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -61104,7 +61071,7 @@
       "label": "En tramitación",
       "sentence": "Arrecife tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -61160,7 +61127,7 @@
       "label": "En tramitación",
       "sentence": "Calvià tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -61216,7 +61183,7 @@
       "label": "En tramitación",
       "sentence": "Ibiza / Eivissa tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -61325,7 +61292,7 @@
       "label": "En tramitación",
       "sentence": "Avilés tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -61510,7 +61477,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.ayto-siero.es/transporte-movilidad/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Siero",
       "calendar": [
         {
@@ -61530,7 +61497,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.ayto-siero.es/transporte-movilidad/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -61782,7 +61749,7 @@
       "verifiedOn": "2026-10-26",
       "officialUrl": "https://www.zbetorrelavega.com/",
       "earlyPaymentAmount": 100,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Torrelavega",
       "calendar": [
         {
@@ -61809,7 +61776,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.zbetorrelavega.com/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -62063,14 +62030,14 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": null,
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Badajoz",
       "calendar": []
     },
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://atlaszbe.es",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -62471,7 +62438,7 @@
       "verifiedOn": "2026-10-29",
       "officialUrl": "https://www.ayto-caceres.es/noticias/el-pleno-aprueba-la-ordenanza-y-el-proyecto-regulador-de-la-zona-de-bajas-emisiones-en-la-ciudad-de-caceres/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Cáceres",
       "calendar": [
         {
@@ -62489,7 +62456,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://www.ayto-caceres.es/noticias/el-pleno-aprueba-la-ordenanza-y-el-proyecto-regulador-de-la-zona-de-bajas-emisiones-en-la-ciudad-de-caceres/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -62858,7 +62825,7 @@
       "verifiedOn": "2026-10-30",
       "officialUrl": "https://merida.es/servicios-municipales/seguridad-ciudadana-trafico/zona-bajas-emisiones/",
       "earlyPaymentAmount": null,
-      "importedOn": "2026-11-19",
+      "importedOn": "2026-12-15",
       "mainZoneName": "ZBE Mérida",
       "calendar": [
         {
@@ -62878,7 +62845,7 @@
     "perimeterSource": {
       "name": "Atlas ZBE (contorno de la DGT)",
       "url": "https://merida.es/servicios-municipales/seguridad-ciudadana-trafico/zona-bajas-emisiones/",
-      "retrieved": "2026-11-19",
+      "retrieved": "2026-12-15",
       "precision": "aproximada"
     },
     "streets": null
@@ -63040,7 +63007,7 @@
       "label": "En tramitación",
       "sentence": "Ceuta tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
@@ -63096,7 +63063,7 @@
       "label": "En tramitación",
       "sentence": "Melilla tiene la ZBE en tramitación: todavía no hay restricciones de acceso por etiqueta.",
       "inventoryUpdated": "2026-10-02",
-      "importedOn": "2026-11-19"
+      "importedOn": "2026-12-15"
     },
     "streets": null,
     "perimeterSource": null
