@@ -67,3 +67,39 @@ export function getNetworkSections(ownRoute: string = BASE_PATH, filePath?: stri
   if (network === null) return null;
   return network.secciones.filter((section) => section.ruta !== ownRoute);
 }
+
+/** Enlace de la red a otra sección (rutas desde la raíz del dominio, sin basePath). */
+export interface NetworkLink {
+  seccion: string;
+  texto: string;
+  href: string;
+}
+
+/** Clave de red de una ciudad: `${BASE_PATH}/${citySlug}` (BASE_PATH es "/es/zbe"). */
+export function cityNetworkKey(citySlug: string): string {
+  return `${BASE_PATH}/${citySlug}`;
+}
+
+function isNetworkLink(value: unknown): value is NetworkLink {
+  if (typeof value !== 'object' || value === null) return false;
+  const link = value as Record<string, unknown>;
+  return typeof link.seccion === 'string' && typeof link.texto === 'string' && typeof link.href === 'string';
+}
+
+/**
+ * Enlaces de red de una página. null si no hay red (sin variable o sin fichero);
+ * lista vacía si la clave no existe. Lanza Error en español si la entrada de la
+ * clave no es una lista de objetos con `seccion`, `texto` y `href` de tipo string.
+ */
+export function getNetworkLinks(pageKey: string, filePath?: string): NetworkLink[] | null {
+  const network = loadNetwork(filePath);
+  if (network === null) return null;
+  if (!Object.hasOwn(network.enlaces, pageKey)) return [];
+  const entry = network.enlaces[pageKey];
+  if (!Array.isArray(entry) || !entry.every(isNetworkLink)) {
+    throw new Error(
+      `La entrada de red de Ododex para la clave "${pageKey}" no es válida: se esperaba una lista de objetos con seccion, texto y href de tipo texto. Regenera el fichero con npm run red en ododex-sitio.`,
+    );
+  }
+  return entry;
+}

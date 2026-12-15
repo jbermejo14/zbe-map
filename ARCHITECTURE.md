@@ -869,3 +869,36 @@ Regla `.anterior`: antes de renombrar, el script copia los tres ficheros vigente
 - `tests/atlas-zbe-download.test.ts`, sin red: un `meta.json` válido pasa; schema distinto de `v1`, `counts` a 0 o JSON roto fallan con un mensaje que nombra el fichero; `zonas.json` y `municipios.json` vacíos fallan; uno válido pasa.
 - `npm test` pasa entero.
 - `npm run atlaszbe:actualizar` funciona en local (lo ejecuta la sesión principal, no el implementador).
+
+## Z12 — Bloque « En Ododex también » en ciudades y etiquetas (15/12/2026)
+
+Contrato de la red en `../ododex-sitio/ARCHITECTURE.md` §16. `config/red-enlaces.json` pasa a tener claves `/es/zbe/<ciudad>` con enlaces a « Centros ITV en {provincia} » y « Radares DGT en {provincia} ».
+
+- `lib/network.ts` añade:
+
+```ts
+/** Enlace de la red a otra sección (rutas desde la raíz del dominio, sin basePath). */
+export interface NetworkLink {
+  seccion: string;
+  texto: string;
+  href: string;
+}
+
+/** Clave de red de una ciudad: `${BASE_PATH}/${citySlug}` (BASE_PATH es "/es/zbe"). */
+export function cityNetworkKey(citySlug: string): string;
+
+/**
+ * Enlaces de red de una página. null si no hay red (sin variable o sin fichero);
+ * lista vacía si la clave no existe. Lanza Error en español si la entrada de la
+ * clave no es una lista de objetos con `seccion`, `texto` y `href` de tipo string.
+ */
+export function getNetworkLinks(pageKey: string, filePath?: string): NetworkLink[] | null;
+```
+
+- `components/NetworkLinks.tsx` (nuevo): `NetworkLinks({ citySlug })` pinta, si hay enlaces, una tarjeta con el mismo estilo que `MunicipalityServiceLinks` (`mb-8 rounded-2xl border border-line bg-elevated/60 p-6`), título `h2` « En Ododex también » con la misma clase que el de `MunicipalityServiceLinks`, y una lista con un `<a href>` por enlace (texto `texto`, clase de enlace igual que `SERVICE_LINK_CLASS`). Enlace normal, no `next/link`: los destinos están fuera del basePath. Sin red o sin enlaces no pinta nada (`null`).
+- `app/[ciudad]/page.tsx` y `app/[ciudad]/[etiqueta]/page.tsx`: `<NetworkLinks citySlug={city.slug} />` justo después de `<MunicipalityServiceLinks … />`.
+- Pruebas (`tests/network-links.test.tsx`, nuevo, con un JSON temporal):
+  - `cityNetworkKey("malaga")` → "/es/zbe/malaga";
+  - `getNetworkLinks` devuelve los enlaces de la clave, `[]` si no existe y `null` sin fichero; lanza con una entrada mal formada;
+  - el componente pinta el título y los dos enlaces con su `href` tal cual; con lista vacía no pinta nada.
+- `npm test` pasa entero.

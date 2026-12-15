@@ -12,6 +12,7 @@ import { SEO_CURRENT_YEAR } from '@/lib/seo';
 import { socialMetadata } from '@/lib/seo-metadata';
 import { NO_RESTRICTIONS_SCHEDULE_TEXT } from '@/lib/atlas-zbe';
 import { MunicipalityServiceLinks } from '@/components/MunicipalityServiceLinks';
+import { NetworkLinks } from '@/components/NetworkLinks';
 import { EnforcementNotice } from '@/components/EnforcementNotice';
 import { ZbeCalendar } from '@/components/ZbeCalendar';
 import {
@@ -447,6 +448,8 @@ export default async function CityBadgePage({ params }: Props) {
       </div>
 
       <MunicipalityServiceLinks citySlug={city.slug} cityName={city.name} />
+
+      <NetworkLinks citySlug={city.slug} />
 
       {/* Navegación interna: Otras etiquetas en esta ciudad */}
       <div className="rounded-2xl border border-line bg-elevated/40 p-6">

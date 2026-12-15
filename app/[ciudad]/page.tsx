@@ -18,6 +18,7 @@ import { canonicalRegion } from '@/lib/regions';
 import { SEO_CURRENT_YEAR, cityMetaDescription, cityMetaTitle } from '@/lib/seo';
 import { socialMetadata } from '@/lib/seo-metadata';
 import { MunicipalityServiceLinks } from '@/components/MunicipalityServiceLinks';
+import { NetworkLinks } from '@/components/NetworkLinks';
 import { EnforcementNotice } from '@/components/EnforcementNotice';
 import { ZbeCalendar } from '@/components/ZbeCalendar';
 import { getVerificationText, isCityVerified } from '@/lib/city-verification';
@@ -368,6 +369,8 @@ export default async function CityZbeSeoPage({ params }: Props) {
       )}
 
       <MunicipalityServiceLinks citySlug={city.slug} cityName={city.name} />
+
+      <NetworkLinks citySlug={city.slug} />
 
       <AdSlot />
     </div>
